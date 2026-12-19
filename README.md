@@ -1,9 +1,11 @@
-# Spatial Physics Canvas
+# Standalone Spatial Physics Canvas
 
-2D rigid-body collision engine.
+A standalone interactive browser experiment. Open `index.html` directly in a modern browser; no Google Canvas, install, build step, account, or third-party runtime is required.
 
-Built by Shimran Alam. Live and playable.
+## Browser hosting
 
-Play: https://share.gemini.google/53oUwYB3yzcw
+A GitHub Pages workflow is included. After merging this branch to `main`, select **GitHub Actions** under Settings → Pages. Once deployed, the experiment will be available at `https://shimrana00-ux.github.io/spatial-physics-canvas/`.
 
-![Spatial Physics Canvas demo](demo.svg)
+## Source
+
+The complete experiment is in `index.html`. It is designed to run independently in the browser.
