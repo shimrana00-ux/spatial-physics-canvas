@@ -8,6 +8,6 @@ Everything lives in a single `index.html` — no libraries, no build step. Open 
 
 Built by Shimran Alam.
 
-Play: https://shimrana00-ux.github.io/spatial-physics-canvas/
+Open `index.html` in a browser to run it.
 
 ![Spatial Physics Canvas demo](demo.svg)
